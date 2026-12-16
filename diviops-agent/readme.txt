@@ -3,7 +3,7 @@ Contributors: diviops
 Tags: divi, mcp, ai, rest-api, site-builder
 Requires at least: 6.5
 Tested up to: 7.2
-Stable tag: 1.5.58
+Stable tag: 1.5.60
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -33,7 +33,7 @@ DiviOps is in public beta. [Follow the setup guide](https://diviops.com/docs/) t
 
 Available operations depend on your installed versions, WordPress permissions and the capabilities reported by the connected site. A successful structural check does not replace a visual review. Preset reference checks have bounded coverage; review uncertain or incomplete results before removing anything.
 
-For the SEO text and recovery workflow, use Free Agent 1.5.43 or later with a compatible MCP server (1.5.72 or later). Bounded native evidence covers The SEO Framework 5.1.4 and Rank Math 1.0.279/1.0.280; separate SCF text-field evidence covers 6.9.4/6.9.5. Evidence is limited to the recorded fixtures, not arbitrary extensions or other editors. Single-page SEO work remains Free. Research and analytics come from separate tools connected to your AI client.
+For the SEO text and recovery workflow, use Free Agent 1.5.43 or later with a compatible MCP server (1.5.72 or later). Bounded native evidence covers The SEO Framework 5.1.4 and Rank Math 1.0.279/1.0.280; separate SCF text-field evidence covers 6.9.4, 6.9.5 and 6.9.11. The 6.9.11 write used a non-sensitive field registered by the owner for the whole post type. Evidence is limited to the recorded fixtures, not arbitrary extensions or other editors. Single-page SEO work remains Free. Research and analytics come from separate tools connected to your AI client.
 
 = Bring your project context =
 
@@ -120,8 +120,17 @@ No. Free includes the core site-authoring bridge described above. Selected advan
 1. Setup steps and a successful connection check in Codex CLI. Divi 5 is required. Install the DiviOps MCP server separately.
 2. An agent-authored page open in the Divi 5 Visual Builder, with the native Heading module content controls available for continued editing. Divi is a separate required product.
 3. An agent-built draft in Divi 5 Visual Builder. Layers shows the Studio visit section, row, column, Text and Heading modules. Divi and the MCP server are installed separately.
+4. The Free dashboard shows setup steps, installed components and what the optional Pro add-on offers.
 
 == Changelog ==
+
+= 1.5.60 =
+
+* The text writer now supports Secure Custom Fields (SCF) 6.9.11. The site owner must first [allow the field](https://github.com/oaris-dev/diviops/blob/main/SETUP.md#scf-field-permissions). This applies to every post of that type. Use it only for non-sensitive fields.
+
+= 1.5.59 =
+
+* The dashboard now explains what you can do with the optional Pro add-on and links to details and pricing.
 
 = 1.5.58 =
 
@@ -415,6 +424,14 @@ No. Free includes the core site-authoring bridge described above. Selected advan
 * Keeps `Stable tag` aligned with the plugin header version.
 
 == Upgrade Notice ==
+
+= 1.5.60 =
+
+SCF 6.9.11 support is here. The site owner must first [allow the field](https://github.com/oaris-dev/diviops/blob/main/SETUP.md#scf-field-permissions) for the whole post type. Use only for non-sensitive fields.
+
+= 1.5.59 =
+
+See what Pro offers and find pricing from the DiviOps dashboard. Building and editing native Divi pages stays Free.
 
 = 1.5.58 =
 
